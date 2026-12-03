@@ -1,0 +1,71 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.data_cards {
+    display: grid;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.card {
+    width: 370px;
+    border: 5px solid white;
+    border-radius: 6px;
+    background-color: var(--sic-fade-blue);
+}
+.card:hover {
+    background-color: var(--sic-blue);
+}
+.pagebody h2 {
+    font-size: 40px;
+    text-align: center;
+}
+.pagebody h3 {
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 15px;
+}
+.pagebody ul {
+    padding-left: 30px;
+}
+.pagebody li {
+    padding-bottom: 5px;
+    font-size: 20px;
+}
+.pagebody a {
+    padding: 20px 10px 10px 0;
+    font-size: 16px;
+    float: right;
+}
+
+@media (min-width: 2000px) {
+    .data_cards {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+@media (min-width: 2600px) {
+    .data_cards {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 1400px) {
+    .data_cards {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 1000px) {
+    .data_cards {
+        grid-template-columns: 1fr;
+    }
+}

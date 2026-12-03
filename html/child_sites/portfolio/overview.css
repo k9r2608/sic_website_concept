@@ -1,0 +1,49 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.pagebody h2 {
+    padding-top: 10px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+.pagebody h3 {
+    padding: 10px 0;
+    font-size: 25px;
+}
+.pagebody p {
+    padding-bottom: 10px;
+}
+.charts {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+.piechart {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+.piechart img {
+    width: 500px;
+}
+.treechart {
+    padding-top: 40px;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+.treechart img {
+    width: 800px;
+}

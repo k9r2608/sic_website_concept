@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+body {
+    box-sizing: border-box;
+}
+
+
+header {
+    width: 100%;
+    height: 150px;
+}
+.top_bar {
+    width: 100%;
+    height: 50px;
+    background-color: #003594;
+}
+
+    .pitt_logo {
+        width: 50px;
+        height: 95px;
+        margin: 0px 0px 0px 0px;
+    }
+    .pitt_icon {
+        margin: 12px 0px 20px 0px;
+        width: 50px;
+        height: 63px;
+    }
+    .pitt_icon:hover, .pitt_icon:focus {
+        margin: 11px -1px 19px -1px;
+        width: 52px;
+        height: 65px;
+    }
+
+.data_bar {
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    box-sizing: border-box;
+    border-top: 4px solid #FFB81C;
+    border-bottom: 4px solid #FFB81C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+    .sic_icon {
+        width: 125px;
+        border-radius: 50%;
+        border: 4px solid #FFB81C;
+    }
+
+.nav_bar {
+    width: 100%;
+    height: 50px;
+    background-color: #003594;
+    display: flex;
+    align-items: center;
+    border: 2px dashed red;
+}
+
+    .nav_list_item {
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav_sub_menu {
+        list-style: none;
+        display: none;
+        width: 150px;
+        height: auto;
+    }
+    .nav_list li:hover .nav_sub_menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        background-color: #003594;
+    }
+    .nav_sub_menu .nav_link {
+        list-style: none;
+        display: block;
+        padding: 10px;
+        font-size: 22px;
+    }
+    .nav_link {
+        text-decoration-line: none;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: white;
+        font-size: 30px;
+        font-weight: bold;
+    }
+    .nav_link:hover, .nav_link:focus {
+        color: #FFB81C;
+    }
+    .nav_list {
+        margin: 0 50px 0 50px;
+        width: auto;
+        height: 55px;
+        display: flex;
+        flex: 1;
+        align-items: center;
+        text-align: center;
+        justify-content: space-between;
+        position: relative;
+    }
+    .nav_list_item {
+        width: auto;
+        height: auto;
+    }

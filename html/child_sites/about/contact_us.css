@@ -1,0 +1,66 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.pagebody h2 {
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+.pagebody h3 {
+    padding: 10px 0;
+    font-size: 25px;
+}
+.pagebody p {
+    padding-bottom: 10px;
+}
+.pagebody ul {
+    padding-left: 50px;
+}
+.pagebody li {
+    padding-bottom: 8px;
+}
+.pagebody small {
+    padding-bottom: 20px;
+    display: block;
+    text-align: center;
+    font-size: 18px;
+}
+dt::before {
+    content: "Q: ";
+}
+dd::before {
+    content: "A: ";
+}
+dt::before, dd::before {
+    color: var(--sic-gold);
+    font-weight: bold;
+}
+dt, dd {
+    padding-bottom: 10px;
+}
+.contact_info p {
+    text-align: center;
+    font-size: 25px;
+}
+
+/* .contact_info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.contact_info p {
+    font-size: 20px;
+}
+.send_message {
+    display: flex;
+    align-items: center;
+} */

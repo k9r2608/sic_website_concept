@@ -1,0 +1,39 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.pagebody a {
+    float: right;
+    font-size: 15px;
+}
+.pagebody h2 {
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+.pagebody h3 {
+    padding: 10px 0;
+    font-size: 25px;
+}
+.pagebody p {
+    padding-bottom: 10px;
+}
+.pagebody ul {
+    padding-left: 50px;
+}
+.pagebody li {
+    padding-bottom: 8px;
+}
+.pagebody small {
+    float: right;
+    font-size: 15px;
+}

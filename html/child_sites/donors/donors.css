@@ -1,0 +1,69 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.pagebody a {
+    float: right;
+    font-size: 15px;
+}
+.pagebody p {
+    padding-bottom: 20px;
+}
+.pagebody h2 {
+    padding-bottom: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+.donor_profiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+.donor_profiles figure {
+    padding: 20px;
+}
+.donor_profiles img {
+    width: 150px;
+}
+.donor_profiles figcaption {
+    padding-top: 10px;
+    font-size: 20px;
+}
+
+
+@media (min-width: 2000px) {
+    .donor_profiles {
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 1600px) and (min-width: 1999px) {
+    .donor_profiles {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 1200px) and (min-width: 1599px) {
+    .donor_profiles {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 1199px) and (min-width: 700px) {
+    .donor_profiles {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 699px) {
+    .donor_profiles {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,59 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+:root {
+    --sic-blue: #0C2836;
+    --sic-fade-blue: #0f2e3d;
+    --sic-gold: #9C773C;
+}
+.pagebody {
+    font-size: 22px;
+}
+#disclaimer {
+    font-size: 16px;
+}
+.pagebody h2 {
+    padding-bottom: 40px;
+    text-align: center;
+    font-size: 30px;
+}
+.pagebody h4 {
+    padding: 10px 0;
+    font-size: 25px;
+}
+.pagebody h5 {
+    padding-bottom: 15px;
+}
+.pagebody p {
+    padding-bottom: 10px;
+}
+.pagebody ul {
+    padding-left: 22px;
+}
+.pagebody li {
+    padding-bottom: 8px;
+}
+.profiles figure {
+    width: 420px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 30px;
+}
+.profiles img {
+    width: 150px;
+}
+.profiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 1800px) {
+    .profiles {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media (max-width: 1200px) {
+    .profiles {
+        grid-template-columns: 1fr;
+    }
+}

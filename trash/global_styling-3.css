@@ -1,0 +1,123 @@
+
+:root { /*names hexadecimal values as a variable*/
+    --pitt-royal: #003594;
+    --pitt-royal-hover: #033eac;
+    --pitt-gold: #FFB81C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#disclaimer {
+    width: 100%;
+    height: 20px;
+    background-color: gray;
+    text-align: center;
+    display: none; /*toggle 'block'/'none'*/
+}
+
+header {
+    width: 100%;
+    height: 120px;
+    background-color: var(--pitt-royal);
+    display: flex;
+    box-shadow: 0 10px 15px darkgray;
+}
+    #head_logo_link {
+        background-color: var(--pitt-gold);
+    }
+    #sic_logo {
+        width: 110px;
+        height: 110px;
+        margin: 5px 5px 5px 5px;
+        box-sizing: border-box;
+        border: 4px solid var(--pitt-royal);
+        border-radius: 50%;
+    }
+    #head_logo_link:hover #sic_logo{
+        border-width: 5px;
+    }
+    .main_head {
+        width: 100%;
+        height: 100%;
+    }
+    .title_bar {
+        width: 100%;
+        height: 55px;
+        border-bottom: 5px solid var(--pitt-gold);
+    }
+        .pitt-bradford_mark {
+            padding-left: 30px;
+            height: 55px;
+            float: right;
+        }
+        .pitt-bradford_mark:hover {
+            background-color: var(--pitt-royal-hover);
+        }
+
+    .nav_bar {
+        padding: 0 50px;
+        width: auto;
+        height: 55px;
+        border-top: 5px solid var(--pitt-gold);
+    }
+    .nav_bar li, .nav_bar a {
+        list-style-type: none;
+        text-decoration-line: none;
+    }
+    .nav_bar a {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 30px;
+    }
+    .nav_list {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        align-items: center;
+        text-align: center;
+    }
+    .nav_sub_menu {
+        display: none;
+    }
+    .nav_list_item {
+        width: 100%;
+        height: 35px;
+        padding: 10px 0;
+    }
+    .nav_list_item:hover {
+        background-color: var(--pitt-royal-hover);
+    }
+    .nav_list_item:hover .nav_link {
+        color: var(--pitt-gold);
+    }
+    .nav_list_item:hover .nav_sub_menu {
+        width: auto;
+        height: auto;
+        display: block;
+        border-radius: 0 0 10px 10px;
+        background-color: var(--pitt-royal);
+        box-shadow: 0 15px 15px darkgray;
+    }
+    .nav_list_item:hover .nav_sub_menu .nav_link {
+        width: auto;
+        height: auto;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        color: white;
+        font-size: 25px;
+    }
+    .nav_sub_menu .nav_link {
+        width: auto;
+        height: auto;
+    }
+    .nav_sub_menu .nav_link:hover {
+        background-color: var(--pitt-royal-hover);
+        border-radius: 0 0 10px 10px;
+    }
+    .nav_list_item .nav_sub_menu .nav_link:hover {
+        color: var(--pitt-gold);
+    }
